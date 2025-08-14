@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <center><h1>Team Shippuden</h1></center>
+<style>
+    body {
+   background-image:url(pexels-moose-photos-170195-1037992.jpg) ;
+   background-size: cover;
+    }
+    .container {
+        border: 5px whitesmoke;
+    }
+    fieldset {
+        width: 300px;
+        border-radius: 40px;
+        border: 2px solid whitesmoke;
+    }
+    .container-blur {
+        backdrop-filter: blur(40px);
+    }
+</style>
+<div class="container-blur">
+<center>
+   <fieldset style="border: 3px solid black;">
+   <form onsubmit="showMessage(event)">
+    <label for="username">Enter your name:</label><br>
+    <input type="text" id="username" required><br><br>
+    <label for="school name">Enter your school name:</label><br>
+    <input type="text" id="school name" required><br><br>
+    <label for="gender">Enter your gender:</label><br>
+    <input type="text" id="gender" required><br><br>
+    <input type="submit" value="Submit">
+  </form>
+    </center>
+   </fieldset>
+</div>
+   <script>
+    function showMessage(event) {
+      event.preventDefault(); // Prevent page reload
+      const name = document.getElementById('username').value;
+      alert("Thank you, " + name + "! Your form has been submitted.");
+    }
+  </script>
+</body>
+</html>
